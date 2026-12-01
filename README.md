@@ -12,9 +12,8 @@ developed by [devlikeapro](https://github.com/devlikeapro) and is available for 
 | Tag | Channel | Contents |
 | --- | --- | --- |
 | `v1.0.x` | stable (Latest) | production engine — no calls feature |
-| `call1.0.x` | calls (pre-release) | stable + voice-calls feature (place/answer/reject/hangup, PCM media stream, WebRTC bridge) |
 
-Each release ships `gows-amd64`, `gows-arm64`, `gows.proto` and `THIRD-PARTY-LICENSES.md`.
+Each release ships `gows-amd64`, `gows-arm64` and `gows.proto`.
 
 ## Credits
 
