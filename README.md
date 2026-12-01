@@ -26,4 +26,4 @@ Each release ships `gows-amd64`, `gows-arm64` and `gows.proto`.
   VoIP library powering the calls channel (MIT). *(call builds only)*
 - **[Pion](https://github.com/pion)** — WebRTC stack for the live-call bridge (MIT). *(call builds only)*
 
-Full attribution and license texts: see the `THIRD-PARTY-LICENSES.md` asset attached to every release.
+Full attribution and license texts: see [THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md) in this repository.
